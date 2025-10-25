@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>БКС-ПРОФ — Оборудование ЦБП</title>
+    <meta property="og:title" content="БКС-ПРОФ — Оборудование ЦБП" />
+    <meta
+      property="og:description"
+      content="Категории оборудования для целлюлозно-бумажной промышленности."
+    />
+    <meta
+      name="description"
+      content="Сводная страница с категориями оборудования ЦБП: РПО, БДМ/КДМ, одежда машин, валы и цилиндры, расходные материалы, пароконденсатная система, гофроагрегаты, арматура и АСУТП."
+    />
+
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.js"></script>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.5/font/bootstrap-icons.css"/>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css"/>
+
+    <!-- Base styles -->
+    <link rel="stylesheet" href="/styles.css" />
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans:wght@400;600;700&display=swap" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&display=swap" rel="stylesheet"/>
+  </head>
+
+  <body>
+    <header class="header">
+      <div class="container nav">
+        <a href="/index.html" class="nav__brand nav__logo">
+          <img
+            src="/media/logo_bks.svg"
+            width="305"
+            alt="БКС‑ПРОФ — логотип"
+            decoding="async"
+          />
+        </a>
+        <div class="nav__right">
+          <div class="navbar">
+            <div class="container-fluid">
+              <form class="d-flex" role="search">
+                <input
+                  class="form-control me-2"
+                  type="search"
+                  placeholder="Поиск по сайту"
+                  aria-label="Search"
+                />
+                <button class="btn btn-outline-success" type="search">
+                  <i class="bi bi-search"></i>
+                </button>
+              </form>
+            </div>
+          </div>
+          <nav class="nav__links">
+            <div class="navbar mobile-search">
+              <div class="container-fluid">
+                <form class="d-flex" role="search">
+                  <input
+                    class="form-control me-2"
+                    type="search"
+                    placeholder="Поиск по сайту"
+                    aria-label="Search"
+                  />
+                  <button class="btn btn-outline-success" type="search">
+                    <i class="bi bi-search"></i>
+                  </button>
+                </form>
+              </div>
+            </div>
+            <a href="/about.html">О компании</a>
+            <div class="nav__dropdown">
+              <a class="nav__dropdown-trigger" href="#">Каталог</a>
+              <div class="nav__dropdown-menu">
+                <a href="#">Оборудование для гофропроизводства</a>
+                <a href="/cat__cbp.html">Оборудование для ЦБП</a>
+              </div>
+            </div>
+            <a href="/partners.html">Партнеры</a>
+            <a href="/project.html">Проекты</a>
+            <a href="/news.html">Новости</a>
+            <a href="/contacts.html">Контакты</a>
+            <a
+              class="phone"
+              href="https://wa.me/79214356494"
+              target="_blank"
+              rel="noopener noreferrer"
+              >+7(921) 435 64-94</a
+            >
+          </nav>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="catalog-hero">
+        <div class="container">
+          <div class="breadcrumbs">
+            <a href="/index.html">Главная</a> · <span>Оборудование</span> · <b>ЦБП</b>
+          </div>
+          <h1 style="margin:0">Оборудование ЦБП</h1>
+        </div>
+      </section>
+
+      <section class="section" id="catalog">
+        <div class="container catalog-layout">
+          <!-- Левое меню -->
+          <aside class="side" aria-label="Меню категорий">
+            <h3>Категории</h3>
+            <ul>
+              <li><a class="active" href="#rpo">Массоподготовка (РПО)</a></li>
+              <li><a href="#bdm">БДМ/КДМ</a></li>
+              <li><a href="#clothes">Одежда машин</a></li>
+              <li><a href="#rolls">Валы и цилиндры</a></li>
+              <li><a href="#consumables-rpo">Расходные материалы РПО</a></li>
+              <li><a href="#steam">Пароконденсатная система</a></li>
+              <li><a href="#corrugators">Гофроагрегаты</a></li>
+              <li><a href="#valves">Арматура и АСУТП</a></li>
+            </ul>
+          </aside>
+
+          <!-- Контент с плитками -->
+          <div>
+            <div class="tiles categories" aria-label="Категории оборудования ЦБП">
+              <a class="tile" id="rpo" href="/product.html" aria-label="РПО — массоподготовка">
+                <img src="/media/first_1.png" alt="РПО — массоподготовка" loading="lazy" decoding="async"/>
+                <span>РПО (массоподготовка)</span>
+              </a>
+
+              <a class="tile" id="bdm" href="/cbp/bdm-kdm.html" aria-label="БДМ и КДМ">
+                <img src="/media/first_2.png" alt="БДМ и КДМ" loading="lazy" decoding="async"/>
+                <span>БДМ/КДМ</span>
+              </a>
+
+              <a class="tile" id="clothes" href="/cbp/clothes.html" aria-label="Одежда машин">
+                <img src="/media/first_1.png" alt="Одежда бумагоделательных машин" loading="lazy" decoding="async"/>
+                <span>Одежда машин</span>
+              </a>
+
+              <a class="tile" id="rolls" href="/cbp/rollers-cylinders.html" aria-label="Валы и цилиндры">
+                <img src="/media/first_2.png" alt="Валы и цилиндры" loading="lazy" decoding="async"/>
+                <span>Валы и цилиндры</span>
+              </a>
+
+              <a class="tile" id="consumables-rpo" href="/cbp/consumables-rpo.html" aria-label="Расходные материалы РПО">
+                <img src="/media/first_1.png" alt="Расходные материалы РПО" loading="lazy" decoding="async"/>
+                <span>Расходные материалы РПО</span>
+              </a>
+
+              <a class="tile" id="steam" href="/cbp/steam-condensate.html" aria-label="Пароконденсатная система">
+                <img src="/media/first_2.png" alt="Элементы пароконденсатной системы" loading="lazy" decoding="async"/>
+                <span>Пароконденсатная система</span>
+              </a>
+
+              <a class="tile" id="corrugators" href="/cbp/corrugators.html" aria-label="Гофроагрегаты">
+                <img src="/media/first_1.png" alt="Гофроагрегаты" loading="lazy" decoding="async"/>
+                <span>Гофроагрегаты</span>
+              </a>
+
+              <a class="tile" id="valves" href="/cbp/valves-automation.html" aria-label="Арматура и АСУТП">
+                <img src="/media/first_2.png" alt="Запорно-регулирующая арматура и АСУТП" loading="lazy" decoding="async"/>
+                <span>Арматура и АСУТП</span>
+              </a>
+            </div>
+
+            <!-- Опционально: быстрый список ссылок под плитками -->
+            <div class="card" style="margin-top:16px">
+              <h3>Быстрые ссылки</h3>
+              <ul class="list">
+                <li><a href="/cbp/rpo.html">Транспортеры, гидроразбиватели, сепараторы, очистители</a></li>
+                <li><a href="/cbp/bdm-kdm.html">Обезвоживание, уплотнения, шабера, ножи</a></li>
+                <li><a href="/cbp/clothes.html">Сетки, сукна, сушильные</a></li>
+                <li><a href="/cbp/rollers-cylinders.html">Отсасывающие, прессовые, сушильные цилиндры</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- CTA -->
+      <section id="contacts" class="section">
+        <div class="container contact">
+          <div>
+            <h2>Запрос на подбор</h2>
+            <p class="muted">Подберём оборудование по ТЗ и срокам.</p>
+            <div class="kpi">
+              <div class="pill">Склад СПб</div>
+              <div class="pill">Сервис</div>
+              <div class="pill">Логистика</div>
+            </div>
+          </div>
+          <div>
+            <div class="card">
+              <h3>Опишите задачу</h3>
+              <form id="contact">
+                <input name="name" placeholder="Имя" required />
+                <input name="phone" type="tel" placeholder="Телефон" autocomplete="tel" required />
+                <textarea name="msg" rows="4" placeholder="Категория и узел, параметры, сроки"></textarea>
+                <button class="btn" type="submit">Отправить</button>
+              </form>
+              <small class="muted">Отправляя форму, вы соглашаетесь с политикой конфиденциальности.</small>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Оверлей -->
+      <div id="menuOverlay" class="menu__overlay"></div>
+
+      <!-- Бургер -->
+      <button class="burger" id="burger" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </main>
+
+    <footer class="footer">
+      <div class="container">
+        <div class="footer__top">
+          <div class="footer__about">
+            <a href="/" class="footer__logo">
+              <img src="/media/logo_bks.svg" alt="БКС-ПРОФ — логотип" />
+            </a>
+            <p>Комплексные поставки оборудования и расходников для ЦБП и гофропроизводства. Подбор, логистика, сервис.</p>
+          </div>
+
+          <div class="footer__menus">
+            <div class="footer__menu">
+              <h4>Компания</h4>
+              <ul>
+                <li><a href="/about.html">О компании</a></li>
+                <li><a href="/index.html#advantages">Преимущества</a></li>
+                <li><a href="/contacts.html">Контакты</a></li>
+              </ul>
+            </div>
+            <div class="footer__menu">
+              <h4>Каталог</h4>
+              <ul>
+                <li><a href="/catalog-cbp.html">Оборудование ЦБП</a></li>
+                <li><a href="/catalog-corrugation.html">Гофропроизводство</a></li>
+                <li><a href="/partners.html">Партнёры</a></li>
+              </ul>
+            </div>
+            <div class="footer__menu">
+              <h4>Документы</h4>
+              <ul>
+                <li><a href="/privacy.html">Политика конфиденциальности</a></li>
+                <li><a href="/terms.html">Обработка персональных данных</a></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer__bottom">
+          <div class="footer__legal">© <span id="y"></span> ООО «БКС-ПРОФ». Все права защищены.</div>
+          <div class="footer__contacts">
+            <a href="tel:+79214356494">+7 (921) 435-64-94</a> ·
+            <a href="https://wa.me/79214356494" target="_blank">WhatsApp</a>
+          </div>
+        </div>
+      </div>
+    </footer>
+
+    <script>lucide.createIcons();document.getElementById('y').textContent=new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+    <script src="/js/index.js"></script>
+  </body>
+</html>
